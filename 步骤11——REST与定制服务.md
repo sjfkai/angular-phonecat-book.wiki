@@ -210,7 +210,4 @@ Chrome 22.0: Executed 4 of 4 SUCCESS (0.038 secs / 0.01 secs)
 我们准备在步骤12（最后一步）中为手机图片替换应用上动画效果。
 
 
-
-
-
-
+[步骤12——应用动画](https://github.com/sjfkai/angular-phonecat-book/wiki/步骤12——应用动画)

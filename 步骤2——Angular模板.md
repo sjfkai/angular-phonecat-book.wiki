@@ -174,26 +174,4 @@ expect(scope.name).toBe('World');
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[步骤3——过滤转换器](https://github.com/sjfkai/angular-phonecat-book/wiki/步骤3——过滤转换器)

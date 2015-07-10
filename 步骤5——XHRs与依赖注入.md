@@ -49,7 +49,7 @@ phonecatApp.controller('PhoneListCtrl', function ($scope, $http) {...}
 Angular的依赖注入管理会在控制器初始化时自动的提供声明的功能，而且依赖注入管理还自动的处理相应的层次依赖关系（通常一个服务功能还取决于其他服务功能，这些问题Angular都会自动处理）。
 
 注意参数的名字很重要（不能随意变动），因为依赖管理会用到这些名字进行查找来解决依赖关系并进行注入。
-![依赖注入过程示意图](../image/tutorial_05.png)
+![依赖注入过程示意图](https://github.com/sjfkai/angular-phonecat-book/blob/master/image/tutorial_05.png)
 
 ## `$`前缀名的约定
 你可以创建自己的服务，事实上我们在步骤11中就会这样做。作为一个名称方面的约定，Angular内置的服务，作用范围方法和一些其它的Angular的API有一个`$`前缀。
@@ -169,3 +169,7 @@ $scope.phones = data.splice(0, 5);
 
 ##小结
 现在你了解学习了使用Angular服务是多么简单（依靠Angular依赖注入机制），下面跳到步骤6，将为手机添加图片缩略图和一些链接。
+
+
+
+[步骤6——模板链接与图形](https://github.com/sjfkai/angular-phonecat-book/wiki/步骤6——模板链接与图形)
